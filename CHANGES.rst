@@ -1,3 +1,11 @@
+1.0.0.post1
+-----------
+
+- Port Unified unquoting of schema/table names from 0.8.15.post2
+  (`62cb922 <https://github.com/Unified/sqlalchemy-redshift/commit/62cb922ce3e8e27d284befa8a37bb221ef522e1f>`_)
+  so dotted schemas are not compiled as ``"dotted.schema"``.
+
+
 1.0.0 (2026-04-27)
 ------------------
 
